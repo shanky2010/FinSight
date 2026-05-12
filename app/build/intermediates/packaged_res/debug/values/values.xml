@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber_600">#854F0B</color>
+    <color name="background_primary">#FFFFFF</color>
+    <color name="background_secondary">#F5F5F5</color>
+    <color name="divider">#EBEBEB</color>
+    <color name="green_600">#3B6D11</color>
+    <color name="nav_selected">#0F6E56</color>
+    <color name="nav_unselected">#888888</color>
+    <color name="red_600">#A32D2D</color>
+    <color name="teal_100">#9FE1CB</color>
+    <color name="teal_400">#1D9E75</color>
+    <color name="teal_50">#E1F5EE</color>
+    <color name="teal_600">#0F6E56</color>
+    <color name="teal_800">#085041</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">FinSight</string>
+    <style name="Theme.FinSight" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/teal_600</item>
+        <item name="colorPrimaryVariant">@color/teal_800</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_400</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/teal_800</item>
+        <item name="android:windowBackground">@color/background_secondary</item>
+    </style>
+</resources>

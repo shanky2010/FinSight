@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\view_category_row.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\view_category_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\view_budget_row.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\view_budget_row.xml"
+    },
+    {
+        "merged": "com.finsight.app-mergeDebugResources-52:/layout/fragment_dashboard.xml",
+        "source": "com.finsight.app-main-55:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\fragment_budget.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\fragment_budget.xml"
+    },
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\fragment_reports.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\fragment_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\item_expense.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\item_expense.xml"
+    },
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\fragment_add_expense.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\fragment_add_expense.xml"
+    },
+    {
+        "merged": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-mergeDebugResources-52:\\layout\\view_category_bar.xml",
+        "source": "C:\\Users\\deepa\\.gradle\\daemon\\8.9\\com.finsight.app-main-55:\\layout\\view_category_bar.xml"
+    }
+]
